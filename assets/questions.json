@@ -1,0 +1,146 @@
+[
+  {
+    "category": "道路標識",
+    "japanese": "この標識は何を示すか？",
+    "chinese": "这个标志表示什么？",
+    "answer": true,
+    "explanationJa": "一時停止の標識です。必ず停止線で停止してください。",
+    "explanationZh": "这是停止标志。必须在停止线前停车。"
+  },
+  {
+    "category": "道路標識",
+    "japanese": "速度制限は標識がなくても常に時速60kmである。",
+    "chinese": "即使没有标志，速度限制也总是60km/h。",
+    "answer": false,
+    "explanationJa": "一般道路は時速60km、市街地は時速40kmなど、道路によって制限速度は異なります。",
+    "explanationZh": "一般道路限速60km/h、市区限速40km/h等，不同道路限速不同。"
+  },
+  {
+    "category": "信号",
+    "japanese": "黄色信号の意味は「注意して進め」である。",
+    "chinese": "黄灯的意思是「注意通过」。",
+    "answer": false,
+    "explanationJa": "黄色信号は「止まれ」です。ただし、安全に停止できない場合は進むことができます。",
+    "explanationZh": "黄灯的意思是「停下」。但若无法安全停车时可以通行。"
+  },
+  {
+    "category": "信号",
+    "japanese": "青色信号が点滅している場合、何を示すか？",
+    "chinese": "绿灯闪烁表示什么？",
+    "answer": true,
+    "explanationJa": "歩行者用信号が青点滅の場合は、もうすぐ赤になることを示します。",
+    "explanationZh": "行人绿灯闪烁表示即将变为红灯。"
+  },
+  {
+    "category": "駐車",
+    "japanese": "駐車禁止の場所でも、5分以内なら駐車してもよい。",
+    "chinese": "禁止停车的地方，5分钟以内可以停车。",
+    "answer": false,
+    "explanationJa": "駐車禁止の場所では、時間に関係なく駐車できません。",
+    "explanationZh": "禁止停车的地方，无论多长时间都不能停车。"
+  },
+  {
+    "category": "駐車",
+    "japanese": "以下のうち、駐車が禁止されている場所はどれか？",
+    "chinese": "以下哪个地方禁止停车？",
+    "answer": true,
+    "explanationJa": "交差点から5メートル以内は駐車禁止です。",
+    "explanationZh": "距离交叉路口5米以内禁止停车。"
+  },
+  {
+    "category": "優先権",
+    "japanese": "交差点で優先道路を走行している場合、左から来る車に道を譲らなければならない。",
+    "chinese": "在交叉路口行驶在优先道路上时，必须让行左侧来车。",
+    "answer": false,
+    "explanationJa": "優先道路を走行している場合は、左から来る車に道を譲る必要はありません。",
+    "explanationZh": "行驶在优先道路上时，无需让行左侧来车。"
+  },
+  {
+    "category": "優先権",
+    "japanese": "緊急自動車が近づいてきた場合、どうすべきか？",
+    "chinese": "当紧急车辆靠近时，应该怎么做？",
+    "answer": true,
+    "explanationJa": "緊急自動車が近づいてきたら、道路の左側に寄って進路を譲らなければなりません。",
+    "explanationZh": "当紧急车辆靠近时，必须靠道路左侧让行。"
+  },
+  {
+    "category": "安全運転",
+    "japanese": "運転中に携帯電話を使用しても、ハンズフリーなら問題ない。",
+    "chinese": "驾驶中使用手机，如果是免提就没问题。",
+    "answer": false,
+    "explanationJa": "運転中の携帯電話使用は、ハンズフリーでも禁止されています。",
+    "explanationZh": "驾驶中使用手机，即使是免提也是禁止的。"
+  },
+  {
+    "category": "安全運転",
+    "japanese": "シートベルトは高速道路だけ着用すればよい。",
+    "chinese": "安全带只需要在高速公路上系。",
+    "answer": false,
+    "explanationJa": "シートベルトは全ての道路で着用が義務付けられています。",
+    "explanationZh": "所有道路都必须系安全带。"
+  },
+  {
+    "category": "酒気帯び",
+    "japanese": "酒気帯び運転の基準となるアルコール濃度は？",
+    "chinese": "酒驾的标准酒精浓度是多少？",
+    "answer": true,
+    "explanationJa": "呼気中アルコール濃度0.15mg/l以上が酒気帯び運転の基準です。",
+    "explanationZh": "呼气酒精浓度0.15mg/l以上为酒驾标准。"
+  },
+  {
+    "category": "酒気帯び",
+    "japanese": "飲酒運転の罰則には罰金だけでなく懲役も含まれる。",
+    "chinese": "酒驾的处罚不仅包括罚款，还包括监禁。",
+    "answer": true,
+    "explanationJa": "酒気帯び運転は3年以下の懲役又は50万円以下の罰金です。",
+    "explanationZh": "酒驾可处3年以下监禁或50万日元以下罚款。"
+  },
+  {
+    "category": "免許",
+    "japanese": "仮免許で路上練習する場合、教習指導員の同乗は必要ない。",
+    "chinese": "临时驾照在路上练习时，不需要教练陪同。",
+    "answer": false,
+    "explanationJa": "仮免許での路上練習は、教習指導員の同乗が必要です。",
+    "explanationZh": "临时驾照在路上练习需要教练陪同。"
+  },
+  {
+    "category": "免許",
+    "japanese": "第一種免許の有効期間は何年か？",
+    "chinese": "第一种驾照的有效期是几年？",
+    "answer": true,
+    "explanationJa": "第一種免許の有効期間は5年です。",
+    "explanationZh": "第一种驾照有效期5年。"
+  },
+  {
+    "category": "高速道路",
+    "japanese": "高速道路で時速100kmで走行する場合、前の車との車間距離は最低何メートル必要か？",
+    "chinese": "在高速公路上以100km/h行驶时，与前车的最小车距是多少米？",
+    "answer": true,
+    "explanationJa": "高速道路では、速度から15を引いた数値が安全な車間距離の目安です。",
+    "explanationZh": "高速公路上，速度减去15是安全车距的参考值。"
+  },
+  {
+    "category": "高速道路",
+    "japanese": "高速道路の路肩は駐車のために使用できる。",
+    "chinese": "高速公路的路肩可以用于停车。",
+    "answer": false,
+    "explanationJa": "路肩は緊急時以外の駐車は禁止されています。",
+    "explanationZh": "路肩除紧急情况外禁止停车。"
+  },
+  {
+    "category": "歩行者",
+    "japanese": "横断歩道に歩行者がいる場合、必ず一時停止しなければならない。",
+    "chinese": "人行横道上有行人时，必须停车让行。",
+    "answer": true,
+    "explanationJa": "横断歩道に歩行者がいる場合は、必ず一時停止して歩行者を優先させなければなりません。",
+    "explanationZh": "人行横道上有行人时，必须停车让行。"
+  },
+  {
+    "category": "歩行者",
+    "japanese": "歩道と車道の区別がない道路では、歩行者は左側を歩かなければならない。",
+    "chinese": "在没有区分人行道和车道的道路上，行人必须靠左侧行走。",
+    "answer": false,
+    "explanationJa": "歩道と車道の区別がない道路では、歩行者は右側を歩かなければなりません。",
+    "explanationZh": "在没有区分人行道和车道的道路上，行人必须靠右侧行走。"
+  }
+]
